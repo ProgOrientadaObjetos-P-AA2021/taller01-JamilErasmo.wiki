@@ -6,4 +6,3 @@ El Lenguaje Unificado de Modelado o UML (“Unified Modeling Language”) es un 
 Estos diagramas de UML son representaciones gráficas que muestran de forma parcial un sistema de información, bien esté siendo desarrollado o ya lo haya sido. Suelen estar acompañados de documentación que les sirve de apoyo, adoptando esta múltiples formas.
 
 Como principal desventaja ampliamente mencionada de UML podemos nombrar el hecho de que se trata de un lenguaje muy amplio, haciendo, en ocasiones, complicado utilizar todas las posibilidades que ofrece. No obstante, los analistas tienden a utilizar los diagramas de forma sencilla, consiguiendo que sean entendidos fácilmente por cualquier persona que accedan a ellos.
-![](https://diagramasuml.com/wp-content/uploads/2018/08/clasificacion-diagramas-1.png)

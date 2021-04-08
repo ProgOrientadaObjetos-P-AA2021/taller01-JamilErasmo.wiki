@@ -51,5 +51,8 @@ Se centran en las condiciones que cambian dentro y entre las líneas de vida a l
 ### Diagrama global de interacciones
 Los diagramas global de interacciones brindan una descripción general del flujo de control donde los nodos del flujo son interacciones o usos de interacción.
 
+### Muestro un esquema sobre todos los tipos de uml:
+![](https://github.com/ProgOrientadaObjetos-P-AA2021/taller01-JamilErasmo/blob/main/Tipos_de_diagramas_uml.png)
+
 Bibliografia:
 https://diagramasuml.com/

@@ -54,5 +54,8 @@ Los diagramas global de interacciones brindan una descripción general del flujo
 ### Muestro un esquema sobre todos los tipos de uml:
 ![](https://github.com/ProgOrientadaObjetos-P-AA2021/taller01-JamilErasmo/blob/main/Tipos_de_diagramas_uml.png)
 
-Bibliografia:
+### conclusión: 
+Estos diagramas de UML son representaciones gráficas que muestran de forma parcial un sistema de información, bien esté siendo desarrollado o ya lo haya sido. Suelen estar acompañados de documentación que les sirve de apoyo, adoptando esta múltiples formas.
+
+Bibliografía:
 https://diagramasuml.com/
